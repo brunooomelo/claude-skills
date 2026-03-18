@@ -1,0 +1,20 @@
+# Claude Code settings and sessions
+settings.json
+settings.local.json
+sessions/
+cache/
+*.lock
+.skill-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credentials and tokens
+*.token
+*.key
+.env
+credentials.json
+
+# External skills (cloned separately)
+external/
